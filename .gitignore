@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Build artifacts (pruebas)
+_build/dev/lib/pruebas/**
+
+# Phoenix colocated files
+_build/dev/phoenix-colocated/
+
+# Compiled assets
+priv/static/assets/
